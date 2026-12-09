@@ -6,7 +6,7 @@
 
 Desenvolvimento e autoria: **Ana Carla Machado Alves** · 2026
 
-[Português](#português) | [English](#english)
+[Português](#português) | [English](#english) | [Estudo de caso interativo / Interactive case study](https://anacarla-acma.github.io/sinalizacao/)
 
 ## Português
 
@@ -39,7 +39,9 @@ O manual técnico da versão V6 documenta 23 comandos, organizados nas seguintes
 | Símbolos | PICTOS, SETAS |
 | Ferramentas complementares | ATP, CP, EST, GAR, MAC, MOTOFAIXA, OT, SV, UT, ZEB |
 
-[Conheça exemplos de aplicação](docs/demonstracoes.md)
+[Conheça exemplos de aplicação](docs/demonstracoes.md) · [Explore o catálogo pesquisável no portfólio](https://anacarla-acma.github.io/sinalizacao/)
+
+![Exemplos conceituais de aplicação de rotinas CAD](assets/exemplos-v6.svg)
 
 ### Resultados experimentais
 
@@ -52,7 +54,7 @@ Em estudo exploratório com duas participantes e quatro projetos, todos os proje
 
 ![Comparação de produtividade: exemplo individual de 24 para 8 minutos](assets/resultado-produtividade.svg)
 
-A redução de 66,7% refere-se a esse exemplo, não à média geral dos quatro projetos. Os resultados são preliminares.
+Nesse exemplo, a economia absoluta foi de 16 minutos. A redução de 66,7% refere-se a esse exemplo, não à média geral dos quatro projetos. Os resultados são preliminares.
 
 ### Divulgação científica
 
@@ -102,7 +104,7 @@ An exploratory study involving two participants and four projects found time sav
 | Execution time (one project) | 24 min | 8 min |
 | Relative reduction | — | 66.7% |
 
-The 66.7% reduction refers to this single example, not the average across all four projects. The results are preliminary.
+The absolute saving in this example was 16 minutes. The 66.7% reduction refers to this single example, not the average across all four projects. The results are preliminary.
 
 ### Scientific dissemination
 
