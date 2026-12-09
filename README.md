@@ -1,5 +1,7 @@
 # Automação de Sinalização Viária com AutoLISP
 
+![Capa do portfólio — esquema ilustrativo de sinalização viária](assets/capa-autolisp.svg)
+
 **Road Traffic Engineering Automation with AutoLISP**
 
 Desenvolvimento e autoria: **Ana Carla Machado Alves** · 2026
@@ -25,24 +27,40 @@ Conjunto de rotinas de automação CAD voltadas à elaboração de projetos de s
 
 As rotinas buscam incorporar parâmetros dos manuais brasileiros de sinalização de trânsito. A aplicação em projetos reais requer conferência técnica e adequação às condições locais.
 
+### Sinalização V6 — catálogo de comandos
+
+O manual técnico da versão V6 documenta 23 comandos, organizados nas seguintes famílias. A lista indica o escopo documentado, não uma certificação de funcionamento em todas as plataformas.
+
+| Família | Comandos documentados |
+| --- | --- |
+| Horizontal longitudinal | BRS, LBO, LCO, LFO, LMS |
+| Horizontal transversal | FTP, FTPE, LDP, LRE, LRV |
+| Legendas e vagas especiais | LEGENDAS, VESP |
+| Símbolos | PICTOS, SETAS |
+| Ferramentas complementares | ATP, CP, EST, GAR, MAC, MOTOFAIXA, OT, SV, UT, ZEB |
+
+[Conheça exemplos de aplicação](docs/demonstracoes.md)
+
 ### Resultados experimentais
 
-Em testes comparativos realizados em quatro projetos, observou-se redução do tempo médio de execução das atividades analisadas:
+Em estudo exploratório com duas participantes e quatro projetos, todos os projetos apresentaram redução de tempo. O pôster apresenta o seguinte exemplo individual:
 
 | Indicador | Sem automação | Com automação |
 | --- | ---: | ---: |
-| Tempo médio | 24 min | 8 min |
+| Tempo de execução (um projeto) | 24 min | 8 min |
 | Redução relativa | — | 66,7% |
 
-Os resultados correspondem às atividades e condições avaliadas, não constituindo garantia de desempenho para todos os projetos.
+![Comparação de produtividade: exemplo individual de 24 para 8 minutos](assets/resultado-produtividade.svg)
+
+A redução de 66,7% refere-se a esse exemplo, não à média geral dos quatro projetos. Os resultados são preliminares.
 
 ### Divulgação científica
 
-O trabalho foi apresentado no **23º Congresso Rio de Transportes (RDT)**, abordando automação de rotinas de sinalização viária e apoio à orçamentação por meio de AutoLISP.
+O trabalho **Automação de projetos de sinalização viária com rotinas AutoLISP em ambiente CAD** foi apresentado no **23º Congresso Rio de Transportes (RDT)**, nº 1771342, por Ana Carla Machado Alves e Marina Leite de Barros Baltar (UFRJ). O pôster descreve 13 comandos no recorte da pesquisa; o catálogo V6 documenta uma etapa posterior do desenvolvimento.
 
 ### Tecnologias e desenvolvimento
 
-AutoLISP, Visual LISP, AutoCAD e GstarCAD. O projeto envolve geometria computacional aplicada ao desenho técnico, parametrização de rotinas e automação de processos. A compatibilidade depende da rotina e da versão do software CAD; a integração mais ampla com planilhas de orçamento está em desenvolvimento.
+AutoLISP, Visual LISP, AutoCAD e GstarCAD. O desenvolvimento contou com apoio de ferramentas de IA (Claude e Gemini), seguido de ajustes e validação pela projetista. O projeto envolve geometria computacional aplicada ao desenho técnico, parametrização de rotinas e automação de processos. A compatibilidade depende da rotina e da versão do software CAD; a integração mais ampla com planilhas de orçamento está em desenvolvimento.
 
 ### Autoria e disponibilidade
 
@@ -71,24 +89,28 @@ A suite of CAD automation routines for road marking and traffic sign design. The
 
 The routines aim to incorporate parameters from Brazilian traffic signage manuals. Real-world use requires technical review and adaptation to local conditions.
 
+### Sinalização V6 command catalog
+
+The V6 technical manual documents 23 commands across longitudinal markings, transverse markings, legends, special parking spaces, symbols and supplementary tools. The research poster covered 13 commands at the time of the study. See the Portuguese catalog above and the [illustrative application examples](docs/demonstracoes.md). Documentation does not imply universal compatibility or technical approval.
+
 ### Experimental results
 
-Comparative tests across four projects showed the following average execution times for the evaluated tasks:
+An exploratory study involving two participants and four projects found time savings in all four. The poster reports the following individual example:
 
 | Metric | Without automation | With automation |
 | --- | ---: | ---: |
-| Average time | 24 min | 8 min |
+| Execution time (one project) | 24 min | 8 min |
 | Relative reduction | — | 66.7% |
 
-These results apply to the tested tasks and conditions, not guaranteed performance across all projects.
+The 66.7% reduction refers to this single example, not the average across all four projects. The results are preliminary.
 
 ### Scientific dissemination
 
-The work was presented at the **23rd Rio de Transportes Congress (RDT)**, addressing road signage automation and cost-estimation support using AutoLISP.
+The work was presented at the **23rd Rio de Transportes Congress (RDT)**, submission no. 1771342, by Ana Carla Machado Alves and Marina Leite de Barros Baltar (UFRJ).
 
 ### Technology and development status
 
-AutoLISP, Visual LISP, AutoCAD and GstarCAD. The project includes computational geometry for technical drafting, parametric routines and process automation. Compatibility depends on the routine and CAD version; broader cost-estimation spreadsheet integration is under development.
+AutoLISP, Visual LISP, AutoCAD and GstarCAD. AI tools (Claude and Gemini) supported programming, followed by adjustments and validation by the designer. The project includes computational geometry for technical drafting, parametric routines and process automation. Compatibility depends on the routine and CAD version; broader cost-estimation spreadsheet integration is under development.
 
 ### Authorship and availability
 
